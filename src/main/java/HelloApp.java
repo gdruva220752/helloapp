@@ -1,6 +1,10 @@
-public class HelloApp {
-    public static void main(String[] args){
-        System.out.println("HelloApp");
+class Hello {
+    public static void main(String[] args) {
+        if (args.length < 1) {
+            System.out.println("Usage: java Hello <name>");
+            return;
+        }
 
+        System.out.println("Hello " + args[0]);
     }
 }
